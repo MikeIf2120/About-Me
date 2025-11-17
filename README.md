@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is ... and I'm a ..., from ....</p>
+<p align="left">My name is Michael and I'm an aspiring software developer, from London</p>
 
 ###
 
