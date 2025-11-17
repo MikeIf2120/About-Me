@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2024<br>📚 I'm currently learning how to write code efficiently<br>🎯 Goals: I would like to gain enough experience to be able to write my own AI<br>🎲 Fun fact: I have taught myself how to Code </p>
+<p align="left">✨ Creating bugs since 2024<br>📚 I'm currently learning how to write code efficiently and <br>🎯 Goals: I would like to gain enough experience to be able to write my own AI<br>🎲 Fun fact: I have taught myself how to Code </p>
 
 ###
 
